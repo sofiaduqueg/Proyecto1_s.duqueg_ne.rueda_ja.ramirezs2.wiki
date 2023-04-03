@@ -37,5 +37,6 @@ Algoritmo: Regresión Lineal Simple y Naïve Bayes
 
 **Reunión de finalización:** Abril 2. En esta reunión se incluyó a la persona de estadística para mostrarle lo trabajado y pedirle sugerencias y recomendaciones sobre lo realizado. Esta persona nos indicó que íbamos por un buen camino y nos dio consejos sobre el negocio y sobre el enfoque que podíamos darle a las conclusiones del proyecto.
 
-<br>
-## **[Video Final](https://youtu.be/iZh8I1zaC1s)**
+**Video Final:**
+https://youtu.be/iZh8I1zaC1s
+
