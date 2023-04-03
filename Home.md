@@ -36,3 +36,7 @@ Algoritmo: Regresión Lineal Simple y Naïve Bayes
 **Reuniones de seguimiento:** No se realizaron reuniones de seguimiento sino que se estuvo en constante comunicación por medio de WhatsApp para verificar que cada uno estuviera cumpliendo con las tareas asignadas y apoyarnos el uno al otro en lo que fuera necesario. 
 
 **Reunión de finalización:** Abril 2. En esta reunión se incluyó a la persona de estadística para mostrarle lo trabajado y pedirle sugerencias y recomendaciones sobre lo realizado. Esta persona nos indicó que íbamos por un buen camino y nos dio consejos sobre el negocio y sobre el enfoque que podíamos darle a las conclusiones del proyecto.
+
+<br>
+
+# **[Video Final](https://youtu.be/iZh8I1zaC1s)**
